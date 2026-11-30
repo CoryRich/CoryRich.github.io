@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Hermes Personal Assistant</title>
+<style>
+  :root { --fg:#14181f; --muted:#5b6472; --line:#e3e7ee; --accent:#2f6f4f; --bg:#ffffff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  .wrap { max-width:760px; margin:0 auto; padding:56px 24px 96px; }
+  header { border-bottom:1px solid var(--line); padding-bottom:28px; margin-bottom:36px; }
+  h1 { font-size:28px; line-height:1.25; margin:0 0 10px; letter-spacing:-0.01em; }
+  h2 { font-size:19px; margin:40px 0 12px; }
+  h3 { font-size:16px; margin:26px 0 8px; }
+  .lede { font-size:17px; color:var(--muted); margin:0; }
+  ul { padding-left:20px; }
+  li { margin:7px 0; }
+  code { background:#f4f6f9; border:1px solid var(--line); border-radius:4px;
+         padding:1px 5px; font-size:13px; word-break:break-all; }
+  .note { background:#f7faf8; border-left:3px solid var(--accent);
+          padding:14px 18px; margin:26px 0; border-radius:0 4px 4px 0; }
+  footer { margin-top:56px; padding-top:22px; border-top:1px solid var(--line);
+           font-size:14px; color:var(--muted); }
+  a { color:var(--accent); }
+  .scope { border:1px solid var(--line); border-radius:6px; padding:14px 18px; margin:12px 0; }
+  .scope h3 { margin-top:0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Privacy Policy</h1>
+  <p class="lede">Hermes Personal Assistant — a private, single-user application.<br>
+  Effective 26 November 2026.</p>
+</header>
+
+<h2>Summary</h2>
+<p>
+  Hermes Personal Assistant is a personal automation tool built by one individual, for that
+  individual's own use. It runs entirely on the owner's own computer. It has exactly one user — the
+  owner — and it accesses only the owner's own Google account, with the owner's explicit
+  authorization.
+</p>
+<p>
+  <strong>Nothing collected by this application is shared, sold, rented, or transmitted to any third
+  party.</strong> It is not used for advertising, profiling, or training machine-learning models. No
+  data belonging to any person other than the owner is ever accessed.
+</p>
+
+<h2>Google API Services — Limited Use disclosure</h2>
+<div class="note">
+  Hermes Personal Assistant's use and transfer of information received from Google APIs to any other
+  app will adhere to the
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services
+  User Data Policy</a>, including the Limited Use requirements.
+</div>
+
+<h2>What Google data this application accesses, and why</h2>
+<p>
+  The application requests the specific permissions listed below. Each is used only for the stated
+  purpose, only on the owner's own device, and only for the owner's own account.
+</p>
+
+<div class="scope">
+  <h3>Gmail</h3>
+  <p><code>gmail.readonly</code> · <code>gmail.modify</code> · <code>gmail.send</code></p>
+  <ul>
+    <li><strong>Read</strong> — to build the owner's private morning briefing: which messages arrived
+        recently, and which look time-sensitive or deadline-bearing.</li>
+    <li><strong>Modify</strong> — to mark messages the owner has already been briefed on, so the same
+        message is not reported twice.</li>
+    <li><strong>Send</strong> — reserved so the owner can ask the assistant to send a message from
+        their own account. No mail is ever sent autonomously or to anyone the owner has not
+        specified.</li>
+  </ul>
+</div>
+
+<div class="scope">
+  <h3>Google Calendar</h3>
+  <p><code>calendar</code></p>
+  <ul>
+    <li><strong>Read</strong> — to report the owner's own schedule, and to flag overlapping or
+        back-to-back commitments.</li>
+    <li><strong>Write</strong> — only to create or update events the owner explicitly asks for.</li>
+  </ul>
+</div>
+
+<div class="scope">
+  <h3>Google Drive, Docs and Sheets</h3>
+  <p><code>drive</code> · <code>documents</code> · <code>spreadsheets</code></p>
+  <ul>
+    <li>Used to read and update the owner's own personal tracking spreadsheets — a body-composition
+        log and a cryptocurrency cost-basis record — that the owner created and maintains for
+        themselves. These files live in the owner's own Google account.</li>
+    <li>Used to create or edit documents only when the owner requests it.</li>
+  </ul>
+</div>
+
+<div class="scope">
+  <h3>Google Contacts</h3>
+  <p><code>contacts.readonly</code></p>
+  <ul>
+    <li>Read-only. Used to resolve names the owner mentions so the assistant can address or identify
+        the right person. It is never used to build marketing lists or contact anyone.</li>
+  </ul>
+</div>
+
+<div class="scope">
+  <h3>Google Health</h3>
+  <p><code>googlehealth.profile.readonly</code> ·
+     <code>googlehealth.activity_and_fitness.readonly</code> ·
+     <code>googlehealth.sleep.readonly</code> ·
+     <code>googlehealth.health_metrics_and_measurements.readonly</code> ·
+     <code>googlehealth.settings.readonly</code></p>
+  <ul>
+    <li>Read-only. Used to read the owner's own fitness and health measurements from their paired
+        wearable — daily step counts, sleep duration, and resting heart rate.</li>
+    <li>These values are written into the owner's own personal spreadsheet and summarised for the
+        owner. They are used to produce a personal fitness summary and to notice meaningful changes,
+        such as a sustained rise in resting heart rate.</li>
+    <li>No diagnosis is produced, no medical advice is given, and this data is never used for
+        insurance, employment, advertising, or any purpose other than the owner's own self-tracking.</li>
+  </ul>
+</div>
+
+<h2>How data is stored</h2>
+<p>
+  All data stays on the owner's own computer and in the owner's own Google account. The application
+  stores a Google OAuth authorization token on the owner's local disk so it can act on the owner's
+  behalf without repeated sign-in. That token is file-permission restricted to the owner's user
+  account and is never transmitted anywhere except directly to Google's API endpoints.
+</p>
+<p>
+  The application does not operate a server, does not maintain a database of user data, and retains
+  no copy of Google user data beyond what is needed locally to perform the tasks above.
+</p>
+
+<h2>Third parties</h2>
+<p>
+  <strong>No Google user data is shared with any third party.</strong> The application does not sell,
+  rent, trade, or otherwise disclose Google user data to advertisers, data brokers, analytics
+  providers, or any other party. There are no advertising SDKs and no tracking pixels.
+</p>
+<p>
+  The application does read public market prices (cryptocurrency quotes) and public news and security
+  feeds. These requests contain no Google user data and are unrelated to the owner's Google account.
+</p>
+
+<h2>Retention and deletion</h2>
+<p>
+  The application retains only what is locally necessary. The owner may delete local data at any time
+  by removing the application's local files, and may revoke the application's access to their Google
+  account at any time through their Google Account permissions:
+  <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+  Once access is revoked, the application can no longer access any Google data, and existing local
+  tokens stop working immediately.
+</p>
+<p>
+  Because the application has a single user — its owner — there are no other users' data to delete and
+  no deletion requests from third parties to process.
+</p>
+
+<h2>Children</h2>
+<p>
+  This application is not directed at children and is not offered to any user other than its owner.
+  It does not knowingly access data belonging to anyone under the age of 13.
+</p>
+
+<h2>Changes to this policy</h2>
+<p>
+  If the application's data practices change, this page will be updated and the effective date above
+  revised. Material changes will be reflected here before they take effect.
+</p>
+
+<h2>Contact</h2>
+<p>
+  For any question about this policy or the application's handling of Google user data:
+  <a href="mailto:Richtec@gmail.com">Richtec@gmail.com</a>
+</p>
+
+<footer>
+  <a href="index.html">← Hermes Personal Assistant</a> · Privacy Policy effective 26 November 2026.
+</footer>
+
+</div>
+</body>
+</html>

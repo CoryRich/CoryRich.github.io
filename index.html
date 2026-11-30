@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hermes Personal Assistant</title>
+<style>
+  :root { --fg:#14181f; --muted:#5b6472; --line:#e3e7ee; --accent:#2f6f4f; --bg:#ffffff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  .wrap { max-width:760px; margin:0 auto; padding:56px 24px 96px; }
+  header { border-bottom:1px solid var(--line); padding-bottom:28px; margin-bottom:36px; }
+  h1 { font-size:29px; line-height:1.25; margin:0 0 10px; letter-spacing:-0.01em; }
+  h2 { font-size:19px; margin:38px 0 12px; letter-spacing:-0.005em; }
+  p, li { color:var(--fg); }
+  .lede { font-size:17px; color:var(--muted); margin:0; }
+  ul { padding-left:20px; }
+  li { margin:7px 0; }
+  code { background:#f4f6f9; border:1px solid var(--line); border-radius:4px;
+         padding:1px 5px; font-size:13.5px; }
+  .note { background:#f7faf8; border-left:3px solid var(--accent);
+          padding:14px 18px; margin:26px 0; border-radius:0 4px 4px 0; }
+  footer { margin-top:56px; padding-top:22px; border-top:1px solid var(--line);
+           font-size:14px; color:var(--muted); }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Hermes Personal Assistant</h1>
+  <p class="lede">A private, single-user automation assistant that runs on its owner's own computer.</p>
+</header>
+
+<h2>What this application is</h2>
+<p>
+  Hermes Personal Assistant is a personal automation tool built and operated by one individual for
+  their own use. It is not a commercial product, it is not offered to the public, and it has exactly
+  one user: the person who runs it. There is no sign-up, no account creation, and no service
+  available to anyone else.
+</p>
+<p>
+  The application runs locally on the owner's own PC. It acts as an assistant that reads the owner's
+  own data — with the owner's explicit permission — to produce summaries, reminders, and records the
+  owner has asked for. Nothing is published, resold, or shared.
+</p>
+
+<h2>What it does</h2>
+<ul>
+  <li><strong>Daily briefing.</strong> Reads the owner's own Google Calendar and Gmail and produces a
+      private morning summary: today's schedule, any overlapping commitments, and anything in the
+      inbox that looks time-sensitive.</li>
+  <li><strong>Fitness tracking.</strong> Reads the owner's own Google Health data (steps, sleep,
+      resting heart rate) and writes those values into a personal spreadsheet the owner maintains, so
+      their own log stays complete without manual entry.</li>
+  <li><strong>Health and recovery watch.</strong> Watches the owner's own health metrics for
+      meaningful changes — such as a sustained rise in resting heart rate — and notifies the owner
+      when something shifts.</li>
+  <li><strong>Personal finance records.</strong> Reads cryptocurrency prices from public market data
+      and updates the owner's own cost-basis spreadsheet. It does not trade, move funds, or connect to
+      any exchange on the owner's behalf.</li>
+  <li><strong>Monitoring.</strong> Watches public sources — security advisories, news feeds — and
+      alerts the owner only when something material changes.</li>
+</ul>
+
+<h2>Who can use it</h2>
+<p>
+  One person. The application authenticates only the owner's own Google account and stores its
+  authorization on the owner's own machine. No other account can be connected, and no user data from
+  any other person is ever accessed.
+</p>
+
+<h2>How your data is handled</h2>
+<p>
+  Google user data accessed by this application is used solely to perform the tasks described above,
+  on the owner's own device, for the owner's own benefit. It is <strong>not</strong> transmitted to
+  any third party, not sold, not used for advertising or profiling, and not used to train any model.
+  Full detail is in the <a href="privacy.html">Privacy Policy</a>.
+</p>
+
+<div class="note">
+  <strong>Privacy Policy:</strong> <a href="privacy.html">hermes-assistant / privacy.html</a> —
+  it describes every Google permission this application requests and exactly what is done with each.
+</div>
+
+<h2>Contact</h2>
+<p>
+  Questions about this application or its data practices:
+  <a href="mailto:Richtec@gmail.com">Richtec@gmail.com</a>
+</p>
+
+<footer>
+  Hermes Personal Assistant — a private, single-user tool. Last updated 26 November 2026.
+</footer>
+
+</div>
+</body>
+</html>
